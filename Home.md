@@ -28,8 +28,6 @@ We make sure all the pre-requisites are ready before start of the project and be
 8. Enabling cors: app.use(cors());
 9. Also need to setup nodejs for porting
 
-add picture here
-
 ### Step-2:
 We have done the required configurations for components in the app.routing.module.ts file
 
@@ -48,11 +46,6 @@ Our login.components.ts is sending a request to nodejs server using url:http://l
 picture
 
 ### Step-5:
-We have our backend layer which handles authentication and creation of JWT token. By receiving request from “login” it creates token and send as the same with the response header and when it receives request from “getDetails” it verify the token received and authenticate and sends the payload as one of the response.
-
-picture
-
-### Step-6:
 We are using local storage to get data from login component and sending a request along with “token” for verification using HttpHeaders and receiving payload as a response.
 
 Picture
