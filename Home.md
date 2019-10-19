@@ -1,7 +1,11 @@
 # JWT token authentication
 ## Authors:
-### Rohita Goparaju : 08
-### Sahaja Adavelli : 01
+### Rohita Goparaju 
+### Class id: 08
+### Lab id: 6_1
+### Sahaja Adavelli
+### Class id: 01
+### Lab id: 6_1
 
 ## Introduction:
 Jwt authentication using JWT token
@@ -65,6 +69,9 @@ We are using local storage to get data from login component and sending a reques
 * Home Page:
 
 <img width="1080" alt="Output 2" src="https://user-images.githubusercontent.com/22124420/67131400-25b7c880-f1ca-11e9-84c3-7f2bcfe97854.PNG">
+
+## Contribution:
+Along with the team mates **Madhuri Sarda** with class id **21** also contributed for the project for token generation and styling
 
 ## Conclusion:
 As part of this exercise we gained new technique that is token based Authentication using JWT which we can also use this in our upcoming projects.
